@@ -353,6 +353,7 @@ P.S :For OOAD I would definitely recommend the book "Diving into Design Patterns
 - https://github.com/prasadgujar/low-level-design-primer [LLD]
 - https://akshay-iyangar.github.io/system-design/ [OOAD/LLD + Sys Des]
 - https://github.com/tssovi/grokking-the-object-oriented-design-interview [LLD/OOAD]
+- https://github.com/design-gurus/grokking-system-design [free HLD guide: design walkthroughs + patterns]
 - https://medium.com/grokking-the-tech-interview/the-complete-guide-to-the-system-design-interview-in-2022-e2d30fe22448
 - https://www.educative.io/blog/complete-guide-to-system-design?eid=5082902844932096
 - https://www.educative.io/blog/how-to-prepare-system-design-interview?eid=5082902844932096
