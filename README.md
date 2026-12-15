@@ -32,6 +32,7 @@ You can look up the pros and cons of learning each with a quick google search of
 + https://runestone.academy/runestone/books/published/pythonds/index.html
 + https://www.geeksforgeeks.org/python-programming-language/
 + https://futurecoder.io/
++ https://paulspythoncourse.com
 + https://www.fullstackpython.com/
 + https://automatetheboringstuff.com/
 + https://youtube.com/playlist?list=PL6gx4Cwl9DGAcbMi1sH6oAMk4JHw91mC_
